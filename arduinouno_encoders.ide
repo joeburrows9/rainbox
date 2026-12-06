@@ -1,0 +1,41 @@
+const byte clkPins[] = {2, 4, 6};
+const byte dtPins[]  = {3, 5, 7};
+const byte swPins[]  = {8, 9, 10};
+
+const byte ccNumbers[] = {16, 17, 18};
+
+int positions[] = {64, 64, 64};
+int lastClk[] = {HIGH, HIGH, HIGH};
+
+void setup() {
+  Serial.begin(115200);
+
+  for (int i = 0; i < 3; i++) {
+    pinMode(clkPins[i], INPUT_PULLUP);
+    pinMode(dtPins[i], INPUT_PULLUP);
+    pinMode(swPins[i], INPUT_PULLUP);
+    lastClk[i] = digitalRead(clkPins[i]);
+  }
+}
+
+void loop() {
+  for (int i = 0; i < 3; i++) {
+    int clk = digitalRead(clkPins[i]);
+
+    if (clk != lastClk[i] && clk == LOW) {
+      if (digitalRead(dtPins[i]) != clk) {
+        positions[i]++;
+      } else {
+        positions[i]--;
+      }
+
+      positions[i] = constrain(positions[i], 0, 127);
+
+      Serial.print(ccNumbers[i]);
+      Serial.print(",");
+      Serial.println(positions[i]);
+    }
+
+    lastClk[i] = clk;
+  }
+}
