@@ -36,9 +36,61 @@ Power source (type-C) for unit (I use a power bank)
 
 **How to**
 
-1. Download Raspberry Pi Imager or Etcher for your computer.
-   Go onto Sunvox website and download their most recent version for Debian.
-   Plug in the SD card that you're using and put the image onto the SD card using the Raspberry Pi Imager or Etcher.
-   Once completed, take the SD card out of your computer and into the slot in the Raspberry Pi. Connect it to a power source. 
+1:  Download RealTimePi from it’s official site: https://unofficialpi.org/Distros/RealtimePi/
 
-2. In the menu page, 
+2: Use Etcher or Raspberry Pi Imager once extracted to etch the file onto the SD card you will be using.
+
+Download cdmline.txt and config.txt and copy them to the root folder of your SD card, overwriting the old files.
+
+Put the SD card into your Raspberry Pi and begin boot. 
+
+
+3: Log into your Pi using secure shell. Open a terminal window and type:
+
+ssh pi@realtimepi
+password is “raspberry”
+
+Once inside, type and enter: 
+sudo raspi-config
+
+Set boot settings to automatic boot on console login.
+
+Exit and enter
+sudo apt-mark hold raspberrypi-kernel
+
+4:  
+
+sudo apt-get update
+sudo apt-get install libsdl2-2.0-0 qjackctl xorg awesome
+
+When prompted for real time process priority, press yes.
+
+sudo apt-get clean
+
+4b optional: Create a folder called bin
+
+Cd /
+mkdir bin
+cd bin
+
+5: 
+wget [sunvox new link]
+unzip -p sunvox-2.0e.zip sunvox/sunvox/linux_arm_armhf_raspberry_pi/sunvox_lofi  [greater than] /home/pi/bin/sunvox_lofi
+chmod +x /home/pi/bin/sunvox_lofi /home/pi/bin/sunvox.sh
+
+6:
+d ~/
+sudo apt-get install gawk bison
+wget -4c https://ftp.gnu.org/gnu/glibc/glibc-2...
+tar -zxvf glibc-2.29.tar.gz
+mkdir glibc229
+cd glibc229
+../glibc-2.29/configure --prefix=/opt/glibc
+make
+make install
+export LD_LIBRARY_PATH=/opt/glibc/lib
+
+
+ 7: Reboot the Raspberry Pi, you will now be able to run SunVox.
+
+ Touch screen LCD preferred for controls, though a mouse can be plugged in. Common issue: no touch due to data only USB cable - check your USB lead is the correct type for transmitting this data before troubleshooting in other ways.
