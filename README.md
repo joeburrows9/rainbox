@@ -1,6 +1,6 @@
 <div align="center">
 
-# FIELD UNIT / 01
+# RAINBOX v1.0 
 ## RASPBERRY PI GROOVEBOX
 
 **A custom-built hardware instrument powered by SunVox**
