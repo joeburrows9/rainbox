@@ -461,7 +461,7 @@ Additional build-specific references and contributions should be credited here a
 
 <div align="center">
 
-**FIELD UNIT / 01**
+**RAINBOX v1.0**
 
 *An independent hardware and software integration project.*
 
