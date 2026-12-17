@@ -3,7 +3,7 @@
 # RAINBOX v1.0 
 
 <p align="center" width="100%">
-<video src="[sound_demo.mp4](https://github.com/joeburrows9/rainbox/blob/40f12cf5d3566b39485b40008976e05780a4e19b/sound_demo.mp4)" width="80%" controls></video>
+<video src="https://github.com/joeburrows9/rainbox/blob/40f12cf5d3566b39485b40008976e05780a4e19b/sound_demo.mp4" width="80%" controls></video>
 </p>
 
 ## RASPBERRY PI GROOVEBOX
