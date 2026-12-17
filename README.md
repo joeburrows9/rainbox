@@ -2,8 +2,8 @@
 
 # RAINBOX v1.0 
 
-<a href="[http://www.youtube.com/watch?feature=player_embedded&v=nTQUwghvy5Q](https://www.youtube.com/watch?v=l_kq_5fP2IE)" target="_blank">
- <img src="blank.jpg" alt="Watch the video" width="240" height="180" border="10" />
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=l_kq_5fP2IE" target="_blank">
+ <img src="https://i9.ytimg.com/vi/l_kq_5fP2IE/mqdefault.jpg?sqp=COTcj9kG-oaymwEmCMACELQB8quKqQMa8AEB-AH-DoACuAiKAgwIABABGEAgQCh_MA8=&rs=AOn4CLCoofXyOn0KD-I5L8yhiI9cheghPA" alt="Watch the video" width="240" height="180" border="10" />
 </a>
 
 ## RASPBERRY PI GROOVEBOX
