@@ -2,7 +2,7 @@
 
 # RAINBOX v1.0 
 
-<video src="sound_demo.mov" width="320" height="240" controls></video>
+<video src="sound_demo.mp4" width="320" height="240" controls></video>
 
 ## RASPBERRY PI GROOVEBOX
 
