@@ -3,7 +3,7 @@
 # RAINBOX v1.0 
 
 <p align="center" width="100%">
-<video src="https://github.com/user-attachments/assets/563d36e5-1c92-49e6-aa88-c873a20ddf1d" width="80%" controls></video>
+<video src="https://www.youtube.com/watch?v=l_kq_5fP2IE" width="80%" controls></video>
 </p>
 
 <a href="https://www.youtube.com/watch?v=l_kq_5fP2IE" target="_blank">alt="Watch the video" width="240" height="180" border="10" />
