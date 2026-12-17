@@ -2,9 +2,9 @@
 
 # RAINBOX v1.0 
 
-<p align="center" width="100%">
-<video src="https://github.com/joeburrows9/rainbox/blob/40f12cf5d3566b39485b40008976e05780a4e19b/sound_demo.mp4" width="80%" controls></video>
-</p>
+<a href="[http://www.youtube.com/watch?feature=player_embedded&v=nTQUwghvy5Q](https://www.youtube.com/watch?v=l_kq_5fP2IE)" target="_blank">
+ <img src="blank.jpg" alt="Watch the video" width="240" height="180" border="10" />
+</a>
 
 ## RASPBERRY PI GROOVEBOX
 
