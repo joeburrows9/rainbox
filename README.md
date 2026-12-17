@@ -6,6 +6,8 @@
  <img src="https://i9.ytimg.com/vi/l_kq_5fP2IE/mqdefault.jpg?sqp=COTcj9kG-oaymwEmCMACELQB8quKqQMa8AEB-AH-DoACuAiKAgwIABABGEAgQCh_MA8=&rs=AOn4CLCoofXyOn0KD-I5L8yhiI9cheghPA" alt="Watch the video" width="240" height="180" border="10" />
 </a>
 
+**youtube for sound demo above**
+
 ## RASPBERRY PI GROOVEBOX
 
 **A custom-built hardware instrument powered by SunVox**
