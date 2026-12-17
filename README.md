@@ -2,7 +2,7 @@
 
 # RAINBOX v1.0 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l_kq_5fP2IE?si=IImSe6tvxQWxBwbt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<video src="sound_demo.mov" width="320" height="240" controls></video>
 
 ## RASPBERRY PI GROOVEBOX
 
