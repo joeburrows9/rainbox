@@ -1,6 +1,9 @@
 <div align="center">
 
 # RAINBOX v1.0 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/l_kq_5fP2IE?si=IImSe6tvxQWxBwbt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## RASPBERRY PI GROOVEBOX
 
 **A custom-built hardware instrument powered by SunVox**
